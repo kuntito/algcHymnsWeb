@@ -11,6 +11,7 @@
  */
 const requiredVariables = [
     "VITE_ALGC_API_BASE_URL",
+    "VITE_ALGC_API_KEY",
 ] as const;
 
 

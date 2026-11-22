@@ -5,6 +5,13 @@ import { AddHymnRequest, AddHymnResponse } from "./saveHymn.types";
 import { UpdateHymnResponse } from "./updateHymn.types";
 
 const BASE_URL = envConfig.VITE_ALGC_API_BASE_URL;
+
+const writeHeaders = {
+    'Content-Type': 'application/json',
+    'ngrok-skip-browser-warning': 'true',
+    'x-api-key': envConfig.VITE_ALGC_API_KEY,
+};
+
 const algcApiClient = {
     getHymns: async (
 
@@ -27,10 +34,7 @@ const algcApiClient = {
             url,
             {
                 method: "POST",
-                headers: {
-                    'Content-Type': 'application/json',
-                    'ngrok-skip-browser-warning': 'true',
-                },
+                headers: writeHeaders,
                 body: JSON.stringify(reqBody),
             }
         );
@@ -45,7 +49,7 @@ const algcApiClient = {
             url,
             {
                 method: "DELETE",
-                headers: { 'ngrok-skip-browser-warning': 'true' },
+                headers: writeHeaders,
             }
         );
 
@@ -60,10 +64,7 @@ const algcApiClient = {
             url,
             {
                 method: "PUT",
-                headers: {
-                    'Content-Type': 'application/json',
-                    'ngrok-skip-browser-warning': 'true',
-                },
+                headers: writeHeaders,
                 body: JSON.stringify(reqBody),
             }
         );
