@@ -98,7 +98,9 @@ const HymnListScreen = () => {
                                     borderRadius: '4px',
                                 },
                             }}
-                            justifyItems={"center"}
+                            display={"flex"}
+                            flexDirection={"column"}
+                            alignItems={"center"}
                         >
                             {hasNoResults ?
                                 (

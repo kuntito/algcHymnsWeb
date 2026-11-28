@@ -140,7 +140,9 @@ const HymnViewScreen = () => {
                             borderRadius: '4px',
                         },
                     }}
-                    justifyItems={"center"}
+                    display={"flex"}
+                    flexDirection={"column"}
+                    alignItems={"center"}
                 >
                     <ListHymnLyrics verses={hymn.verses} />
                 </Box>
